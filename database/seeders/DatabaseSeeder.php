@@ -249,5 +249,7 @@ Staff: press updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
